@@ -1,0 +1,70 @@
+digraph graphname 
+{
+bgcolor="#0a0e17";
+node [shape=box, style="filled,rounded",color = "#00fff9" fillcolor="#12172b", fontcolor = "#37e4f4" fontname="Comic Sans MS"];edge [color="#b026ff", penwidth=1.5, arrowsize=0.8];
+z31 [shape=Mrecord,label="{data = britania bula v conflicte|{left = 13D0| right = 41A0}|parent = NULL}"]
+z32 [shape=Mrecord,label="{data = war between 2 contry|{left = 14C0| right = 1790}|parent = 12E0}"]
+z33 [shape=Mrecord,label="{data = voina za nezavisimost|{left = 15B0| right = 16A0}|parent = 13D0}"]
+z34 [shape=Mrecord,label="{data = voina za nezavisimosti USA|{left = NULL| right = NULL}|parent = 14C0}"]
+z33 -> z34
+z35 [shape=Mrecord,label="{data = sto letnai voina|{left = NULL| right = NULL}|parent = 14C0}"]
+z33 -> z35
+z32 -> z33
+z36 [shape=Mrecord,label="{data = voina bez tankov|{left = 1880| right = 1B50}|parent = 13D0}"]
+z37 [shape=Mrecord,label="{data = russia won|{left = 1970| right = 1A60}|parent = 1790}"]
+z38 [shape=Mrecord,label="{data = napoleonovskie voinu|{left = NULL| right = NULL}|parent = 1880}"]
+z37 -> z38
+z39 [shape=Mrecord,label="{data = semeletnui voina|{left = NULL| right = NULL}|parent = 1880}"]
+z37 -> z39
+z36 -> z37
+z40 [shape=Mrecord,label="{data = russia lose|{left = 1C40| right = 40B0}|parent = 1790}"]
+z41 [shape=Mrecord,label="{data = hybrid war|{left = 1D30| right = 4970}|parent = 1B50}"]
+z42 [shape=Mrecord,label="{data = holodnay voina|{left = NULL| right = NULL}|parent = 1C40}"]
+z41 -> z42
+z43 [shape=Mrecord,label="{data = blesk|{left = 4D30| right = 7F40}|parent = 1C40}"]
+z44 [shape=Mrecord,label="{data = qurtz|{left = NULL| right = NULL}|parent = 4970}"]
+z43 -> z44
+z45 [shape=Mrecord,label="{data = ww1|{left = NULL| right = NULL}|parent = 4970}"]
+z43 -> z45
+z41 -> z43
+z40 -> z41
+z46 [shape=Mrecord,label="{data = ww2|{left = NULL| right = NULL}|parent = 1B50}"]
+z40 -> z46
+z36 -> z40
+z32 -> z36
+z31 -> z32
+z47 [shape=Mrecord,label="{data = asia vs europe|{left = 4290| right = 52D0}|parent = 12E0}"]
+z48 [shape=Mrecord,label="{data = voina za svishennuy zemlu|{left = 4380| right = 51E0}|parent = 41A0}"]
+z49 [shape=Mrecord,label="{data = krestovue pohodu|{left = NULL| right = NULL}|parent = 4290}"]
+z48 -> z49
+z50 [shape=Mrecord,label="{data = gidrant of sperma|{left = 5000| right = 46A0}|parent = 4290}"]
+z51 [shape=Mrecord,label="{data = tumba|{left = NULL| right = NULL}|parent = 51E0}"]
+z50 -> z51
+z52 [shape=Mrecord,label="{data = greek-persian wars|{left = NULL| right = NULL}|parent = 51E0}"]
+z50 -> z52
+z48 -> z50
+z47 -> z48
+z53 [shape=Mrecord,label="{data = grashdanskai voina|{left = 50F0| right = 4F10}|parent = 41A0}"]
+z54 [shape=Mrecord,label="{data = novoe vremi|{left = 4E20| right = 4A60}|parent = 52D0}"]
+z55 [shape=Mrecord,label="{data = grashdanskay voina v usa|{left = NULL| right = NULL}|parent = 50F0}"]
+z54 -> z55
+z56 [shape=Mrecord,label="{data = peloponesskai war|{left = NULL| right = NULL}|parent = 50F0}"]
+z54 -> z56
+z53 -> z54
+z57 [shape=Mrecord,label="{data = rimskai voina|{left = 44C0| right = 4B50}|parent = 52D0}"]
+z58 [shape=Mrecord,label="{data = punicheskai voina|{left = NULL| right = NULL}|parent = 4F10}"]
+z57 -> z58
+z59 [shape=Mrecord,label="{data = voina iz za very|{left = 45B0| right = 4C40}|parent = 4F10}"]
+z60 [shape=Mrecord,label="{data = thidzatiletnai voina|{left = NULL| right = NULL}|parent = 4B50}"]
+z59 -> z60
+z61 [shape=Mrecord,label="{data = 40 ton democratii na golovu|{left = 4790| right = 4880}|parent = 4B50}"]
+z62 [shape=Mrecord,label="{data = voina v afganistane|{left = NULL| right = NULL}|parent = 4C40}"]
+z61 -> z62
+z63 [shape=Mrecord,label="{data = voina troezrstvia|{left = NULL| right = NULL}|parent = 4C40}"]
+z61 -> z63
+z59 -> z61
+z57 -> z59
+z53 -> z57
+z47 -> z53
+z31 -> z47
+}

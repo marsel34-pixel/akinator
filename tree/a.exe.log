@@ -1,0 +1,1244 @@
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe,
+
+ВНЕЗАПНО: signal (22, 0x00): SIGABRT: Аварийное завершение программы, вызвана функция abort(). 
+
+С помощью функции signal() вы можете сами обработать эту ошибку.
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF76DA4C030 (64-bit), Flags: CMdRe0, Thread: 0x3AB0 (Main), GetLastError(): 5 (Отказано в доступе). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF76D9CD033 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF76D9CD39E in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txOnSignal()
+# 2 0x00007FFA023C2139 in C:\Windows\System32\ucrtbase.dll: raise()
+# 3 0x00007FFA023A5261 in C:\Windows\System32\ucrtbase.dll: abort()
+# 4 0x00007FFA0235FF6D in C:\Windows\System32\ucrtbase.dll: controlfp_s()
+# 5 0x00007FFA023C3291 in C:\Windows\System32\ucrtbase.dll: assert()
+# 6 0x00007FF76D9E30F3 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+# 7 0x00007FF76D9C14A6 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 11 2026 22:47:56, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 11 2026 22:48:04
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe,
+
+ВНЕЗАПНО: signal (22, 0x00): SIGABRT: Аварийное завершение программы, вызвана функция abort(). 
+
+С помощью функции signal() вы можете сами обработать эту ошибку.
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF666CBC030 (64-bit), Flags: CMdRe0, Thread: 0x3ED4 (Main), GetLastError(): 5 (Отказано в доступе). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF666C3D033 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF666C3D39E in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txOnSignal()
+# 2 0x00007FFA023C2139 in C:\Windows\System32\ucrtbase.dll: raise()
+# 3 0x00007FFA023A5261 in C:\Windows\System32\ucrtbase.dll: abort()
+# 4 0x00007FFA0235FF6D in C:\Windows\System32\ucrtbase.dll: controlfp_s()
+# 5 0x00007FFA023C3291 in C:\Windows\System32\ucrtbase.dll: assert()
+# 6 0x00007FF666C533B1 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+# 7 0x00007FF666C314A6 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 11 2026 23:46:11, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 11 2026 23:46:19
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe,
+
+ВНЕЗАПНО: signal (11, 0x00): SIGSEGV: Доступ по неверному указателю. Ставьте ассерты! 
+
+С помощью функции signal() вы можете сами обработать эту ошибку.
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF7DAD6D030 (64-bit), Flags: CMdRe0, Thread: 0x3840 (Main). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF7DACED033 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF7DACED39E in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txOnSignal()
+# 2 0x00007FF7DAD06102 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: _gnu_exception_handler() at D:/W/B/src/mingw-w64/mingw-w64-crt/crt/crt_handler.c:209
+# 3 0x00007FFA023B1D1F in C:\Windows\System32\ucrtbase.dll: _C_specific_handler()
+# 4 0x00007FFA051064AF in C:\Windows\SYSTEM32\ntdll.dll: _chkstk()
+# 5 0x00007FFA05064065 in C:\Windows\SYSTEM32\ntdll.dll: RtlWow64GetCurrentMachine()
+# 6 0x00007FFA05105DEE in C:\Windows\SYSTEM32\ntdll.dll: KiUserExceptionDispatcher()
+# 7 0x00007FFA023ED7CA in C:\Windows\System32\ucrtbase.dll: strcpy()
+# 8 0x00007FF7DAD03330 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: addPhase()
+# 9 0x00007FF7DAD038CE in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+#10 0x00007FF7DACE14A6 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 12 2026 08:39:57, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 12 2026 08:40:06
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe,
+
+ВНЕЗАПНО: signal (11, 0x00): SIGSEGV: Доступ по неверному указателю. Ставьте ассерты! 
+
+С помощью функции signal() вы можете сами обработать эту ошибку.
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF65D44D030 (64-bit), Flags: CMdRe0, Thread: 0x1ED0 (Main). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF65D3CD033 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF65D3CD39E in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txOnSignal()
+# 2 0x00007FF65D3E6112 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: _gnu_exception_handler() at D:/W/B/src/mingw-w64/mingw-w64-crt/crt/crt_handler.c:209
+# 3 0x00007FFA023B1D1F in C:\Windows\System32\ucrtbase.dll: _C_specific_handler()
+# 4 0x00007FFA051064AF in C:\Windows\SYSTEM32\ntdll.dll: _chkstk()
+# 5 0x00007FFA05064065 in C:\Windows\SYSTEM32\ntdll.dll: RtlWow64GetCurrentMachine()
+# 6 0x00007FFA05105DEE in C:\Windows\SYSTEM32\ntdll.dll: KiUserExceptionDispatcher()
+# 7 0x00007FFA023ED7CA in C:\Windows\System32\ucrtbase.dll: strcpy()
+# 8 0x00007FF65D3E3330 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: addPhase()
+# 9 0x00007FF65D3E38DD in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+#10 0x00007FF65D3C14A6 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 12 2026 08:41:41, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 12 2026 08:41:49
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe,
+
+ВНЕЗАПНО: signal (11, 0x00): SIGSEGV: Доступ по неверному указателю. Ставьте ассерты! 
+
+С помощью функции signal() вы можете сами обработать эту ошибку.
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF62053C030 (64-bit), Flags: CMdRe0, Thread: 0x35D8 (Main). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF6204BD033 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF6204BD39E in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txOnSignal()
+# 2 0x00007FF6204D6042 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: _gnu_exception_handler() at D:/W/B/src/mingw-w64/mingw-w64-crt/crt/crt_handler.c:209
+# 3 0x00007FFA023B1D1F in C:\Windows\System32\ucrtbase.dll: _C_specific_handler()
+# 4 0x00007FFA051064AF in C:\Windows\SYSTEM32\ntdll.dll: _chkstk()
+# 5 0x00007FFA05064065 in C:\Windows\SYSTEM32\ntdll.dll: RtlWow64GetCurrentMachine()
+# 6 0x00007FFA05105DEE in C:\Windows\SYSTEM32\ntdll.dll: KiUserExceptionDispatcher()
+# 7 0x00007FFA023ED7CA in C:\Windows\System32\ucrtbase.dll: strcpy()
+# 8 0x00007FF6204D3330 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: addPhase()
+# 9 0x00007FF6204D3805 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+#10 0x00007FF6204B14A6 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 12 2026 08:45:31, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 12 2026 08:45:40
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe,
+
+ВНЕЗАПНО: signal (22, 0x00): SIGABRT: Аварийное завершение программы, вызвана функция abort(). 
+
+С помощью функции signal() вы можете сами обработать эту ошибку.
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF6260BC030 (64-bit), Flags: CMdRe0, Thread: 0x4240 (Main), GetLastError(): 5 (Отказано в доступе). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF62603D033 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF62603D39E in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txOnSignal()
+# 2 0x00007FFA023C2139 in C:\Windows\System32\ucrtbase.dll: raise()
+# 3 0x00007FFA023A5261 in C:\Windows\System32\ucrtbase.dll: abort()
+# 4 0x00007FFA0235FF6D in C:\Windows\System32\ucrtbase.dll: controlfp_s()
+# 5 0x00007FFA023C3291 in C:\Windows\System32\ucrtbase.dll: assert()
+# 6 0x00007FF626053346 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: addPhase()
+# 7 0x00007FF626053835 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+# 8 0x00007FF6260314A6 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 12 2026 08:49:11, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 12 2026 08:49:19
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe,
+
+ВНЕЗАПНО: signal (22, 0x00): SIGABRT: Аварийное завершение программы, вызвана функция abort(). 
+
+С помощью функции signal() вы можете сами обработать эту ошибку.
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF6B98EC030 (64-bit), Flags: CMdRe0, Thread: 0x2C80 (Main), GetLastError(): 5 (Отказано в доступе). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF6B986D033 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF6B986D39E in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txOnSignal()
+# 2 0x00007FFA023C2139 in C:\Windows\System32\ucrtbase.dll: raise()
+# 3 0x00007FFA023A5261 in C:\Windows\System32\ucrtbase.dll: abort()
+# 4 0x00007FFA0235FF6D in C:\Windows\System32\ucrtbase.dll: controlfp_s()
+# 5 0x00007FFA023C3291 in C:\Windows\System32\ucrtbase.dll: assert()
+# 6 0x00007FF6B9883346 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: addPhase()
+# 7 0x00007FF6B9883835 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+# 8 0x00007FF6B98614A6 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 12 2026 10:47:07, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 12 2026 10:47:20
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe, файл: C:\Users\zakir\Downloads\TX\TXLib.h, строка: 13805, функция: bool {anonymous}::TX::txDrawText(double, double, double, double, const char*, unsigned int, HDC),
+
+Сообщение: ВНЕЗАПНО: Логическая ошибка: Неверно, что "text".
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF74BB0D030 (64-bit), Flags: CMdRe0, Thread: 0x2D14 (Main), GetLastError(): 160 (Неверны один или несколько аргументов). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF74BA8D033 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF74BA99401 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::txDrawText()
+# 2 0x00007FF74BAA2B88 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: drawAll()
+# 3 0x00007FF74BAA3AB7 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+# 4 0x00007FF74BA814A6 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 12 2026 11:34:35, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 12 2026 11:34:42
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib сообщает:
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe, файл: C:\Users\zakir\Downloads\TX\TXLib.h, строка: 13813, функция: bool {anonymous}::TX::txDrawText(double, double, double, double, const char*, unsigned int, HDC),
+
+Сообщение: Параметр x0 = 150 больше, чем x1 = -50. Текст выводиться не будет.
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF75FCCD030 (64-bit), Flags: CMdRe0, Thread: 0x2374 (Main), GetLastError(): 13 (Недопустимые данные). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF75FC4D033 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF75FC595AD in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::txDrawText()
+# 2 0x00007FF75FC62D42 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: drawAll()
+# 3 0x00007FF75FC63DEB in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+# 4 0x00007FF75FC414A6 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 12 2026 12:18:12, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 12 2026 12:18:20
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib сообщает:
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe, файл: C:\Users\zakir\Downloads\TX\TXLib.h, строка: 13819, функция: bool {anonymous}::TX::txDrawText(double, double, double, double, const char*, unsigned int, HDC),
+
+Сообщение: Параметр y0 = 150 больше, чем y1 = -50. Текст выводиться не будет.
+
+#2: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF75FCCD030 (64-bit), Flags: CMdRe0, Thread: 0x2374 (Main), GetLastError(): 13 (Недопустимые данные). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF75FC4D033 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF75FC5960D in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::txDrawText()
+# 2 0x00007FF75FC62D42 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: drawAll()
+# 3 0x00007FF75FC63DEB in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+# 4 0x00007FF75FC414A6 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 12 2026 12:18:12, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 12 2026 12:18:20
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe, файл: C:\Users\zakir\Downloads\TX\TXLib.h, строка: 14051, функция: bool {anonymous}::TX::txBitBlt(HDC, double, double, double, double, HDC, double, double, unsigned int),
+
+Сообщение: Параметр "sourceImage" неверен. Возможно, этот холст не создан, или уже уничтожен, или не загрузилась картинка.
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF7735BD030 (64-bit), Flags: CMdRe0, Thread: 0x5FC (Main), GetLastError(): 13 (Недопустимые данные). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF77353D033 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF77354AC70 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::txBitBlt()
+# 2 0x00007FF773553069 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: drawAll()
+# 3 0x00007FF77355410A in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+# 4 0x00007FF7735314A6 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 12 2026 15:24:32, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 12 2026 15:24:47
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe, файл: C:\Users\zakir\Downloads\TX\TXLib.h, строка: 13991, функция: HDC__* {anonymous}::TX::txLoadImage(const char*, int, int, unsigned int, unsigned int),
+
+Сообщение: ВНЕЗАПНО: Логическая ошибка: Неверно, что "filename && *filename".
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF67855D030 (64-bit), Flags: CMdRe0, Thread: 0x4F68 (Main), GetLastError(): 160 (Неверны один или несколько аргументов). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF6784DD033 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF6784EA73D in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::txLoadImage()
+# 2 0x00007FF6784F3D88 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: addPhase()
+# 3 0x00007FF6784F43F8 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+# 4 0x00007FF6784D14A6 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 12 2026 17:21:51, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 12 2026 17:22:03
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe, файл: C:\Users\zakir\Downloads\TX\TXLib.h, строка: 13991, функция: HDC__* {anonymous}::TX::txLoadImage(const char*, int, int, unsigned int, unsigned int),
+
+Сообщение: ВНЕЗАПНО: Логическая ошибка: Неверно, что "filename && *filename".
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF6CE80D030 (64-bit), Flags: CMdRe0, Thread: 0x208C (Main), GetLastError(): 160 (Неверны один или несколько аргументов), errno: 2 (No such file or directory), _doserrno: 3 (No such process). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF6CE78D033 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF6CE79A73D in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::txLoadImage()
+# 2 0x00007FF6CE7A372B in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: addingImages()
+# 3 0x00007FF6CE7A383C in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: GuessingPhaseGameLogic()
+# 4 0x00007FF6CE7A475A in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+# 5 0x00007FF6CE7814A6 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 12 2026 21:24:12, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 12 2026 21:24:31
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib сообщает:
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe, файл: C:\Users\zakir\Downloads\TX\TXLib.h, строка: 13819, функция: bool {anonymous}::TX::txDrawText(double, double, double, double, const char*, unsigned int, HDC),
+
+Сообщение: Параметр y0 = 550 больше, чем y1 = 500. Текст выводиться не будет.
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF73F4CD030 (64-bit), Flags: CMdRe0, Thread: 0x57B0 (Main), GetLastError(): 13 (Недопустимые данные). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF73F44D033 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF73F45960D in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::txDrawText()
+# 2 0x00007FF73F462DC5 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: drawAll()
+# 3 0x00007FF73F464834 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+# 4 0x00007FF73F4414A6 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 12 2026 21:31:04, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 12 2026 21:31:08
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib сообщает:
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe, файл: C:\Users\zakir\Downloads\TX\TXLib.h, строка: 13819, функция: bool {anonymous}::TX::txDrawText(double, double, double, double, const char*, unsigned int, HDC),
+
+Сообщение: Параметр y0 = 550 больше, чем y1 = 500. Текст выводиться не будет.
+
+#2: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF73F4CD030 (64-bit), Flags: CMdRe0, Thread: 0x57B0 (Main), GetLastError(): 13 (Недопустимые данные). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF73F44D033 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF73F45960D in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::txDrawText()
+# 2 0x00007FF73F462DC5 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: drawAll()
+# 3 0x00007FF73F464834 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+# 4 0x00007FF73F4414A6 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 12 2026 21:31:04, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 12 2026 21:31:08
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib сообщает:
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe, файл: C:\Users\zakir\Downloads\TX\TXLib.h, строка: 13819, функция: bool {anonymous}::TX::txDrawText(double, double, double, double, const char*, unsigned int, HDC),
+
+Сообщение: Параметр y0 = 550 больше, чем y1 = 500. Текст выводиться не будет.
+
+#3: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF73F4CD030 (64-bit), Flags: CMdRe0, Thread: 0x57B0 (Main), GetLastError(): 13 (Недопустимые данные). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF73F44D033 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF73F45960D in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::txDrawText()
+# 2 0x00007FF73F462DC5 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: drawAll()
+# 3 0x00007FF73F464834 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+# 4 0x00007FF73F4414A6 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 12 2026 21:31:04, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 12 2026 21:31:08
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe, файл: C:\Users\zakir\Downloads\TX\TXLib.h, строка: 13991, функция: HDC__* {anonymous}::TX::txLoadImage(const char*, int, int, unsigned int, unsigned int),
+
+Сообщение: ВНЕЗАПНО: Логическая ошибка: Неверно, что "filename && *filename".
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF7E574F050 (64-bit), Flags: CMdRe0, Thread: 0x4C88 (Main), GetLastError(): 160 (Неверны один или несколько аргументов). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF7E56CD183 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF7E56DA88D in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::txLoadImage()
+# 2 0x00007FF7E56E39D0 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: addingImages()
+# 3 0x00007FF7E56E3AE1 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: GuessingPhaseGameLogic()
+# 4 0x00007FF7E56E4AC9 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+# 5 0x00007FF7E56C15F0 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 12 2026 21:59:51, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 12 2026 21:59:58
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe, файл: C:\Users\zakir\Downloads\TX\TXLib.h, строка: 10249, функция: HICON__* {anonymous}::TX::_txCreateTXIcon(int),
+
+Сообщение: ВНЕЗАПНО: Логическая ошибка: Неверно, что "icon".
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF7DE7AF050 (64-bit), Flags: CMdRe0, Thread: 0x2FE4 (Main), GetLastError(): 5 (Отказано в доступе). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF7DE72D183 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF7DE72942F in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txCreateTXIcon()
+# 2 0x00007FF7DE734F09 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::txNotifyIcon()
+# 3 0x00007FF7DE73A728 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::txCreateCompatibleDC()
+# 4 0x00007FF7DE73A96D in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::txLoadImage()
+# 5 0x00007FF7DE743DF5 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: GuessingPhaseGameLogic()
+# 6 0x00007FF7DE744C82 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+# 7 0x00007FF7DE7215F0 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 13 2026 20:17:46, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 13 2026 21:31:28
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib сообщает:
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe, файл: C:\Users\zakir\Downloads\TX\TXLib.h, строка: 11164, функция: HDC__* {anonymous}::TX::_txBuffer_Create(HWND, const POINT*, HBITMAP, RGBQUAD**),
+
+Сообщение: Cannot create buffer: CreateCompatibleDC() failed
+
+#2: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF7DE7AF050 (64-bit), Flags: CMdrE0, Thread: 0x3ECC (Canvas). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF7DE72D183 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF7DE72C9FB in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txBuffer_Create()
+# 2 0x00007FF7DE72915E in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txCreateTXIcon()
+# 3 0x00007FF7DE734F09 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::txNotifyIcon()
+# 4 0x00007FF7DE729EC3 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txCanvas_OnDESTROY()
+# 5 0x00007FF7DE7297D6 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txCanvas_WndProc()
+# 6 0x00007FFE88F352E6 in C:\Windows\System32\USER32.dll: CallWindowProcW()
+# 7 0x00007FFE88F34B6C in C:\Windows\System32\USER32.dll: GetFocus()
+# 8 0x00007FFE88F5F543 in C:\Windows\System32\USER32.dll: GetWindowDpiAwarenessContext()
+# 9 0x00007FFE8B15A424 in C:\Windows\SYSTEM32\ntdll.dll: KiUserCallbackDispatcher()
+#10 0x00007FFE88C81384 in C:\Windows\System32\win32u.dll: NtUserMessageCall()
+#11 0x00007FFE88F37DDB in C:\Windows\System32\USER32.dll: IsWindowEnabled()
+#12 0x00007FFE88F2C51E in C:\Windows\System32\USER32.dll: SetScrollInfo()
+#13 0x00007FF7DE7299C2 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txCanvas_WndProc()
+#14 0x00007FFE88F352E6 in C:\Windows\System32\USER32.dll: CallWindowProcW()
+#15 0x00007FFE88F34B6C in C:\Windows\System32\USER32.dll: GetFocus()
+#16 0x00007FFE88F5F543 in C:\Windows\System32\USER32.dll: GetWindowDpiAwarenessContext()
+#17 0x00007FFE8B15A424 in C:\Windows\SYSTEM32\ntdll.dll: KiUserCallbackDispatcher()
+#18 0x00007FFE88C81384 in C:\Windows\System32\win32u.dll: NtUserMessageCall()
+#19 0x00007FFE88F37DDB in C:\Windows\System32\USER32.dll: IsWindowEnabled()
+#20 0x00007FFE88F39C29 in C:\Windows\System32\USER32.dll: GetWindowLongA()
+#21 0x00007FFE84E467BD in C:\Windows\system32\uxtheme.dll: Ordinal75()
+#22 0x00007FFE84E9AC66 in C:\Windows\system32\uxtheme.dll: Ordinal90()
+#23 0x00007FFE84E488D6 in C:\Windows\system32\uxtheme.dll: Ordinal75()
+#24 0x00007FFE84E4745E in C:\Windows\system32\uxtheme.dll: Ordinal75()
+#25 0x00007FFE88F2C53C in C:\Windows\System32\USER32.dll: SetScrollInfo()
+#26 0x00007FF7DE7299C2 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txCanvas_WndProc()
+#27 0x00007FFE88F352E6 in C:\Windows\System32\USER32.dll: CallWindowProcW()
+#28 0x00007FFE88F34B6C in C:\Windows\System32\USER32.dll: GetFocus()
+#29 0x00007FFE88F5F543 in C:\Windows\System32\USER32.dll: GetWindowDpiAwarenessContext()
+#30 0x00007FFE8B15A424 in C:\Windows\SYSTEM32\ntdll.dll: KiUserCallbackDispatcher()
+#31 0x00007FFE88C81384 in C:\Windows\System32\win32u.dll: NtUserMessageCall()
+#32 0x00007FFE88F37DDB in C:\Windows\System32\USER32.dll: IsWindowEnabled()
+#33 0x00007FFE88F39C29 in C:\Windows\System32\USER32.dll: GetWindowLongA()
+#34 0x00007FFE84E467BD in C:\Windows\system32\uxtheme.dll: Ordinal75()
+#35 0x00007FFE84E85C29 in C:\Windows\system32\uxtheme.dll: SetWindowThemeAttribute()
+#36 0x00007FFE84E488D6 in C:\Windows\system32\uxtheme.dll: Ordinal75()
+#37 0x00007FFE84E4745E in C:\Windows\system32\uxtheme.dll: Ordinal75()
+#38 0x00007FFE88F2C53C in C:\Windows\System32\USER32.dll: SetScrollInfo()
+#39 0x00007FF7DE7299C2 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txCanvas_WndProc()
+#40 0x00007FFE88F352E6 in C:\Windows\System32\USER32.dll: CallWindowProcW()
+#41 0x00007FFE88F35DBD in C:\Windows\System32\USER32.dll: IsWindowUnicode()
+#42 0x00007FF7DE7284EE in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txCanvas_ThreadProc()
+#43 0x00007FFE8A48F0AD in C:\Windows\System32\msvcrt.dll: beginthreadex()
+#44 0x00007FFE8A48F17C in C:\Windows\System32\msvcrt.dll: endthreadex()
+#45 0x00007FFE89B2DDA7 in C:\Windows\System32\KERNEL32.dll: BaseThreadInitThunk()
+#46 0x00007FFE8B0B9C5C in C:\Windows\SYSTEM32\ntdll.dll: RtlUserThreadStart()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 13 2026 20:17:46, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 13 2026 21:31:28
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib сообщает:
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe, файл: C:\Users\zakir\Downloads\TX\TXLib.h, строка: 11173, функция: HDC__* {anonymous}::TX::_txBuffer_Create(HWND, const POINT*, HBITMAP, RGBQUAD**),
+
+Сообщение: Cannot create buffer: CreateCompatibleBitmap() failed
+
+#3: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF7DE7AF050 (64-bit), Flags: CMdrE0, Thread: 0x3ECC (Canvas), GetLastError(): 87 (Параметр задан неверно). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF7DE72D183 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF7DE72CAAA in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txBuffer_Create()
+# 2 0x00007FF7DE72915E in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txCreateTXIcon()
+# 3 0x00007FF7DE734F09 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::txNotifyIcon()
+# 4 0x00007FF7DE729EC3 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txCanvas_OnDESTROY()
+# 5 0x00007FF7DE7297D6 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txCanvas_WndProc()
+# 6 0x00007FFE88F352E6 in C:\Windows\System32\USER32.dll: CallWindowProcW()
+# 7 0x00007FFE88F34B6C in C:\Windows\System32\USER32.dll: GetFocus()
+# 8 0x00007FFE88F5F543 in C:\Windows\System32\USER32.dll: GetWindowDpiAwarenessContext()
+# 9 0x00007FFE8B15A424 in C:\Windows\SYSTEM32\ntdll.dll: KiUserCallbackDispatcher()
+#10 0x00007FFE88C81384 in C:\Windows\System32\win32u.dll: NtUserMessageCall()
+#11 0x00007FFE88F37DDB in C:\Windows\System32\USER32.dll: IsWindowEnabled()
+#12 0x00007FFE88F2C51E in C:\Windows\System32\USER32.dll: SetScrollInfo()
+#13 0x00007FF7DE7299C2 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txCanvas_WndProc()
+#14 0x00007FFE88F352E6 in C:\Windows\System32\USER32.dll: CallWindowProcW()
+#15 0x00007FFE88F34B6C in C:\Windows\System32\USER32.dll: GetFocus()
+#16 0x00007FFE88F5F543 in C:\Windows\System32\USER32.dll: GetWindowDpiAwarenessContext()
+#17 0x00007FFE8B15A424 in C:\Windows\SYSTEM32\ntdll.dll: KiUserCallbackDispatcher()
+#18 0x00007FFE88C81384 in C:\Windows\System32\win32u.dll: NtUserMessageCall()
+#19 0x00007FFE88F37DDB in C:\Windows\System32\USER32.dll: IsWindowEnabled()
+#20 0x00007FFE88F39C29 in C:\Windows\System32\USER32.dll: GetWindowLongA()
+#21 0x00007FFE84E467BD in C:\Windows\system32\uxtheme.dll: Ordinal75()
+#22 0x00007FFE84E9AC66 in C:\Windows\system32\uxtheme.dll: Ordinal90()
+#23 0x00007FFE84E488D6 in C:\Windows\system32\uxtheme.dll: Ordinal75()
+#24 0x00007FFE84E4745E in C:\Windows\system32\uxtheme.dll: Ordinal75()
+#25 0x00007FFE88F2C53C in C:\Windows\System32\USER32.dll: SetScrollInfo()
+#26 0x00007FF7DE7299C2 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txCanvas_WndProc()
+#27 0x00007FFE88F352E6 in C:\Windows\System32\USER32.dll: CallWindowProcW()
+#28 0x00007FFE88F34B6C in C:\Windows\System32\USER32.dll: GetFocus()
+#29 0x00007FFE88F5F543 in C:\Windows\System32\USER32.dll: GetWindowDpiAwarenessContext()
+#30 0x00007FFE8B15A424 in C:\Windows\SYSTEM32\ntdll.dll: KiUserCallbackDispatcher()
+#31 0x00007FFE88C81384 in C:\Windows\System32\win32u.dll: NtUserMessageCall()
+#32 0x00007FFE88F37DDB in C:\Windows\System32\USER32.dll: IsWindowEnabled()
+#33 0x00007FFE88F39C29 in C:\Windows\System32\USER32.dll: GetWindowLongA()
+#34 0x00007FFE84E467BD in C:\Windows\system32\uxtheme.dll: Ordinal75()
+#35 0x00007FFE84E85C29 in C:\Windows\system32\uxtheme.dll: SetWindowThemeAttribute()
+#36 0x00007FFE84E488D6 in C:\Windows\system32\uxtheme.dll: Ordinal75()
+#37 0x00007FFE84E4745E in C:\Windows\system32\uxtheme.dll: Ordinal75()
+#38 0x00007FFE88F2C53C in C:\Windows\System32\USER32.dll: SetScrollInfo()
+#39 0x00007FF7DE7299C2 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txCanvas_WndProc()
+#40 0x00007FFE88F352E6 in C:\Windows\System32\USER32.dll: CallWindowProcW()
+#41 0x00007FFE88F35DBD in C:\Windows\System32\USER32.dll: IsWindowUnicode()
+#42 0x00007FF7DE7284EE in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txCanvas_ThreadProc()
+#43 0x00007FFE8A48F0AD in C:\Windows\System32\msvcrt.dll: beginthreadex()
+#44 0x00007FFE8A48F17C in C:\Windows\System32\msvcrt.dll: endthreadex()
+#45 0x00007FFE89B2DDA7 in C:\Windows\System32\KERNEL32.dll: BaseThreadInitThunk()
+#46 0x00007FFE8B0B9C5C in C:\Windows\SYSTEM32\ntdll.dll: RtlUserThreadStart()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 13 2026 20:17:46, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 13 2026 21:31:28
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe, файл: C:\Users\zakir\Downloads\TX\TXLib.h, строка: 11175, функция: HDC__* {anonymous}::TX::_txBuffer_Create(HWND, const POINT*, HBITMAP, RGBQUAD**),
+
+Сообщение: Обнаружен нулевой или ложный результат.
+
+#4: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF7DE7AF050 (64-bit), Flags: CMdrE0, Thread: 0x3ECC (Canvas), GetLastError(): 6 (Неверный дескриптор). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF7DE72D183 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF7DE72CAF4 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txBuffer_Create()
+# 2 0x00007FF7DE72915E in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txCreateTXIcon()
+# 3 0x00007FF7DE734F09 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::txNotifyIcon()
+# 4 0x00007FF7DE729EC3 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txCanvas_OnDESTROY()
+# 5 0x00007FF7DE7297D6 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txCanvas_WndProc()
+# 6 0x00007FFE88F352E6 in C:\Windows\System32\USER32.dll: CallWindowProcW()
+# 7 0x00007FFE88F34B6C in C:\Windows\System32\USER32.dll: GetFocus()
+# 8 0x00007FFE88F5F543 in C:\Windows\System32\USER32.dll: GetWindowDpiAwarenessContext()
+# 9 0x00007FFE8B15A424 in C:\Windows\SYSTEM32\ntdll.dll: KiUserCallbackDispatcher()
+#10 0x00007FFE88C81384 in C:\Windows\System32\win32u.dll: NtUserMessageCall()
+#11 0x00007FFE88F37DDB in C:\Windows\System32\USER32.dll: IsWindowEnabled()
+#12 0x00007FFE88F2C51E in C:\Windows\System32\USER32.dll: SetScrollInfo()
+#13 0x00007FF7DE7299C2 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txCanvas_WndProc()
+#14 0x00007FFE88F352E6 in C:\Windows\System32\USER32.dll: CallWindowProcW()
+#15 0x00007FFE88F34B6C in C:\Windows\System32\USER32.dll: GetFocus()
+#16 0x00007FFE88F5F543 in C:\Windows\System32\USER32.dll: GetWindowDpiAwarenessContext()
+#17 0x00007FFE8B15A424 in C:\Windows\SYSTEM32\ntdll.dll: KiUserCallbackDispatcher()
+#18 0x00007FFE88C81384 in C:\Windows\System32\win32u.dll: NtUserMessageCall()
+#19 0x00007FFE88F37DDB in C:\Windows\System32\USER32.dll: IsWindowEnabled()
+#20 0x00007FFE88F39C29 in C:\Windows\System32\USER32.dll: GetWindowLongA()
+#21 0x00007FFE84E467BD in C:\Windows\system32\uxtheme.dll: Ordinal75()
+#22 0x00007FFE84E9AC66 in C:\Windows\system32\uxtheme.dll: Ordinal90()
+#23 0x00007FFE84E488D6 in C:\Windows\system32\uxtheme.dll: Ordinal75()
+#24 0x00007FFE84E4745E in C:\Windows\system32\uxtheme.dll: Ordinal75()
+#25 0x00007FFE88F2C53C in C:\Windows\System32\USER32.dll: SetScrollInfo()
+#26 0x00007FF7DE7299C2 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txCanvas_WndProc()
+#27 0x00007FFE88F352E6 in C:\Windows\System32\USER32.dll: CallWindowProcW()
+#28 0x00007FFE88F34B6C in C:\Windows\System32\USER32.dll: GetFocus()
+#29 0x00007FFE88F5F543 in C:\Windows\System32\USER32.dll: GetWindowDpiAwarenessContext()
+#30 0x00007FFE8B15A424 in C:\Windows\SYSTEM32\ntdll.dll: KiUserCallbackDispatcher()
+#31 0x00007FFE88C81384 in C:\Windows\System32\win32u.dll: NtUserMessageCall()
+#32 0x00007FFE88F37DDB in C:\Windows\System32\USER32.dll: IsWindowEnabled()
+#33 0x00007FFE88F39C29 in C:\Windows\System32\USER32.dll: GetWindowLongA()
+#34 0x00007FFE84E467BD in C:\Windows\system32\uxtheme.dll: Ordinal75()
+#35 0x00007FFE84E85C29 in C:\Windows\system32\uxtheme.dll: SetWindowThemeAttribute()
+#36 0x00007FFE84E488D6 in C:\Windows\system32\uxtheme.dll: Ordinal75()
+#37 0x00007FFE84E4745E in C:\Windows\system32\uxtheme.dll: Ordinal75()
+#38 0x00007FFE88F2C53C in C:\Windows\System32\USER32.dll: SetScrollInfo()
+#39 0x00007FF7DE7299C2 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txCanvas_WndProc()
+#40 0x00007FFE88F352E6 in C:\Windows\System32\USER32.dll: CallWindowProcW()
+#41 0x00007FFE88F35DBD in C:\Windows\System32\USER32.dll: IsWindowUnicode()
+#42 0x00007FF7DE7284EE in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txCanvas_ThreadProc()
+#43 0x00007FFE8A48F0AD in C:\Windows\System32\msvcrt.dll: beginthreadex()
+#44 0x00007FFE8A48F17C in C:\Windows\System32\msvcrt.dll: endthreadex()
+#45 0x00007FFE89B2DDA7 in C:\Windows\System32\KERNEL32.dll: BaseThreadInitThunk()
+#46 0x00007FFE8B0B9C5C in C:\Windows\SYSTEM32\ntdll.dll: RtlUserThreadStart()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 13 2026 20:17:46, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 13 2026 21:31:28
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib сообщает:
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe, файл: C:\Users\zakir\Downloads\TX\TXLib.h, строка: 13819, функция: bool {anonymous}::TX::txDrawText(double, double, double, double, const char*, unsigned int, HDC),
+
+Сообщение: Параметр y0 = -400 больше, чем y1 = -460. Текст выводиться не будет.
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF76AF5F050 (64-bit), Flags: CMdRe0, Thread: 0x4BD0 (Main), GetLastError(): 13 (Недопустимые данные). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF76AEDD183 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF76AEE979D in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::txDrawText()
+# 2 0x00007FF76AEF33F4 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: drawAll()
+# 3 0x00007FF76AEF5036 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+# 4 0x00007FF76AED15F0 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 17 2026 11:27:28, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 17 2026 11:27:36
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib сообщает:
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe, файл: C:\Users\zakir\Downloads\TX\TXLib.h, строка: 13819, функция: bool {anonymous}::TX::txDrawText(double, double, double, double, const char*, unsigned int, HDC),
+
+Сообщение: Параметр y0 = -400 больше, чем y1 = -460. Текст выводиться не будет.
+
+#2: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF76AF5F050 (64-bit), Flags: CMdRe0, Thread: 0x4BD0 (Main), GetLastError(): 13 (Недопустимые данные). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF76AEDD183 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF76AEE979D in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::txDrawText()
+# 2 0x00007FF76AEF33F4 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: drawAll()
+# 3 0x00007FF76AEF5036 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+# 4 0x00007FF76AED15F0 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 17 2026 11:27:28, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 17 2026 11:27:37
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib сообщает:
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe, файл: C:\Users\zakir\Downloads\TX\TXLib.h, строка: 13819, функция: bool {anonymous}::TX::txDrawText(double, double, double, double, const char*, unsigned int, HDC),
+
+Сообщение: Параметр y0 = -400 больше, чем y1 = -460. Текст выводиться не будет.
+
+#3: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF76AF5F050 (64-bit), Flags: CMdRe0, Thread: 0x4BD0 (Main), GetLastError(): 13 (Недопустимые данные). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF76AEDD183 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF76AEE979D in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::txDrawText()
+# 2 0x00007FF76AEF33F4 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: drawAll()
+# 3 0x00007FF76AEF5036 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+# 4 0x00007FF76AED15F0 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 17 2026 11:27:28, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 17 2026 11:27:37
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib сообщает:
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe, файл: C:\Users\zakir\Downloads\TX\TXLib.h, строка: 13819, функция: bool {anonymous}::TX::txDrawText(double, double, double, double, const char*, unsigned int, HDC),
+
+Сообщение: Параметр y0 = -400 больше, чем y1 = -460. Текст выводиться не будет.
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF76AF5F050 (64-bit), Flags: CMdRe0, Thread: 0x2794 (Main), GetLastError(): 13 (Недопустимые данные). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF76AEDD183 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF76AEE979D in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::txDrawText()
+# 2 0x00007FF76AEF33F4 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: drawAll()
+# 3 0x00007FF76AEF5036 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+# 4 0x00007FF76AED15F0 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 17 2026 11:27:28, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 17 2026 11:28:00
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib сообщает:
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe, файл: C:\Users\zakir\Downloads\TX\TXLib.h, строка: 13819, функция: bool {anonymous}::TX::txDrawText(double, double, double, double, const char*, unsigned int, HDC),
+
+Сообщение: Параметр y0 = -400 больше, чем y1 = -460. Текст выводиться не будет.
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF7171AF050 (64-bit), Flags: CMdRe0, Thread: 0x2180 (Main), GetLastError(): 13 (Недопустимые данные). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF71712D183 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF71713979D in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::txDrawText()
+# 2 0x00007FF7171433BE in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: drawAll()
+# 3 0x00007FF717145000 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+# 4 0x00007FF7171215F0 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 17 2026 11:31:13, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 17 2026 11:31:23
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib сообщает:
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe, файл: C:\Users\zakir\Downloads\TX\TXLib.h, строка: 13819, функция: bool {anonymous}::TX::txDrawText(double, double, double, double, const char*, unsigned int, HDC),
+
+Сообщение: Параметр y0 = -400 больше, чем y1 = -460. Текст выводиться не будет.
+
+#2: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF7171AF050 (64-bit), Flags: CMdRe0, Thread: 0x2180 (Main), GetLastError(): 13 (Недопустимые данные). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF71712D183 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF71713979D in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::txDrawText()
+# 2 0x00007FF7171433BE in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: drawAll()
+# 3 0x00007FF717145000 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+# 4 0x00007FF7171215F0 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 17 2026 11:31:13, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 17 2026 11:31:24
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib сообщает:
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe, файл: C:\Users\zakir\Downloads\TX\TXLib.h, строка: 13819, функция: bool {anonymous}::TX::txDrawText(double, double, double, double, const char*, unsigned int, HDC),
+
+Сообщение: Параметр y0 = -400 больше, чем y1 = -460. Текст выводиться не будет.
+
+#1: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF7171AF050 (64-bit), Flags: CMdRe0, Thread: 0x2638 (Main), GetLastError(): 13 (Недопустимые данные). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF71712D183 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF71713979D in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::txDrawText()
+# 2 0x00007FF7171433BE in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: drawAll()
+# 3 0x00007FF717145000 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+# 4 0x00007FF7171215F0 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 17 2026 11:31:13, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 17 2026 11:33:04
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib сообщает:
+
+Программа: C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe, файл: C:\Users\zakir\Downloads\TX\TXLib.h, строка: 13819, функция: bool {anonymous}::TX::txDrawText(double, double, double, double, const char*, unsigned int, HDC),
+
+Сообщение: Параметр y0 = -400 больше, чем y1 = -460. Текст выводиться не будет.
+
+#2: TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400], Instance: 0x00007FF7171AF050 (64-bit), Flags: CMdRe0, Thread: 0x2638 (Main), GetLastError(): 13 (Недопустимые данные). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF71712D183 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::_txError()
+# 1 0x00007FF71713979D in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: (anonymous namespace)::TX::txDrawText()
+# 2 0x00007FF7171433BE in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: drawAll()
+# 3 0x00007FF717145000 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: gameProgram()
+# 4 0x00007FF7171215F0 in C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 175, Date: 2025-12-31 23:02:50 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\zakir\Downloads\TX\TXLib.h
+Compiled:	Nov 17 2026 11:31:13, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 14.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Nov 17 2026 11:33:03
+
+Run file:	C:\Users\zakir\OneDrive\Документы\cProject\tree\a.exe
+Directory:	C:\Users\zakir\OneDrive\Документы\cProject\tree
+
+--------------------------------------------------

@@ -1,0 +1,1 @@
+int askAI(const char* name, char *bufferForAnswer);
